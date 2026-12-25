@@ -7,7 +7,7 @@ const TIMEOUT_MS = 9_000
 const MAX_BYTES = 800_000
 
 /** A generic client name. Nothing about the operator goes out in the header. */
-const UA = "AskridgeBot/1.0 (+https://github.com/itsanubhav009/askridge-ai-search-visibility)"
+const UA = "AskridgeBot/1.0 (+https://github.com/boolean-works/askridge-ai-search-visibility)"
 
 const BUSINESS_TYPES = [
   "localbusiness", "dentist", "medicalbusiness", "medicalclinic", "homeandconstructionbusiness",

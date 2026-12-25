@@ -21,7 +21,7 @@ Checks whether Claude, ChatGPT, Gemini and Perplexity name a business when custo
 
 ## Links
 - Live: https://askridge-ai-search-visibility.vercel.app
-- Code: https://github.com/itsanubhav009/askridge-ai-search-visibility
+- Code: https://github.com/boolean-works/askridge-ai-search-visibility
 
 ## Images (1600×1200, upload in this order)
 1. 01-cover.png: overview
